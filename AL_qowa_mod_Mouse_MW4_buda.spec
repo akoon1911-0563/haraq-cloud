@@ -2,11 +2,11 @@
 
 
 a = Analysis(
-    ['C:/New folder/cy_build/main.py'],
-    pathex=['C:/New folder/cy_build'],
+    ['C:/New folder/main.py'],
+    pathex=['C:/New folder'],
     binaries=[],
     datas=[('C:/New folder/blocked_walls', 'blocked_walls')],
-    hiddenimports=[],
+    hiddenimports=['tracker', 'controller_engine', 'auth'],
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],
