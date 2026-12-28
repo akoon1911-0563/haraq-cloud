@@ -2,8 +2,8 @@
 
 
 a = Analysis(
-    ['C:/New folder/main.py'],
-    pathex=['C:/New folder'],
+    ['C:/New folder/cy_build/main.py'],
+    pathex=['C:/New folder/cy_build'],
     binaries=[],
     datas=[('C:/New folder/blocked_walls', 'blocked_walls')],
     hiddenimports=[],
