@@ -405,6 +405,7 @@ def find_pure_diamond_markers(frame_bgr, hsv, min_area, left_offset, top_offset,
 
         x, y, w, h = cv2.boundingRect(c)
         if not ai_verify_enemy_marker(frame_bgr, hsv, raw_mask, c, x, y, w, h, fov_w, fov_h): continue
+        if not ai_verify_enemy_marker(frame_bgr, hsv, raw_mask, c, x, y, w, h, fov_w, fov_h): continue
 
         if area < min_a or w < 4 or h < 4 or w > 20 or h > 20 or area > 280:
 
@@ -889,6 +890,7 @@ class HighSpeedTracker:
                 if sleep_t > 0:
 
                     time.sleep(sleep_t)
+
 
 
 

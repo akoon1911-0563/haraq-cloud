@@ -100,8 +100,11 @@ class CrimsonTacticalApp:
         self.root.geometry(f"960x620+{(sw - 960)//2}+{(sh - 620)//2}")
 
         self.tracker = HighSpeedTracker()
-        self.ctrl_bridge = ControllerBridge(self.tracker)
-        self.ctrl_bridge.start()
+        try:
+            self.ctrl_bridge = ControllerBridge(self.tracker)
+            if self.ctrl_bridge is not None: self.ctrl_bridge.start()
+        except Exception:
+            self.ctrl_bridge = None
         self.overlay = FOVOverlay(root)
         self.overlay.start_loop(self.tracker)
 
@@ -698,6 +701,7 @@ if __name__ == "__main__":
     root = tk.Tk()
     app = CrimsonTacticalApp(root)
     root.mainloop()
+
 
 
 
