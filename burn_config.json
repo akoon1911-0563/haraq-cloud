@@ -1,0 +1,12 @@
+{
+  "fov": 254,
+  "strength": 100,
+  "scan_rate": 240,
+  "min_area": 6,
+  "target_mode": "قفل واحد مغلق",
+  "body_part": "الصدر",
+  "custom_drop": 32,
+  "auto_aim": true,
+  "mouse_monitor": true,
+  "recoil": true
+}

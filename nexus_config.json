@@ -1,0 +1,11 @@
+{
+  "fov": 180,
+  "strength": 95,
+  "scan_rate": 240,
+  "min_area": 6,
+  "target_mode": "دائرة صغيرة",
+  "body_part": "الرأس",
+  "custom_drop": 12,
+  "auto_aim": true,
+  "mouse_monitor": true
+}
