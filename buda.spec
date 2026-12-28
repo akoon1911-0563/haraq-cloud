@@ -2,10 +2,10 @@
 
 
 a = Analysis(
-    ['C:/Users/Admin/OneDrive/Desktop/SEND_UPDATES_NOW/main.py'],
-    pathex=[],
+    ['C:/New folder/main.py'],
+    pathex=['C:/New folder'],
     binaries=[],
-    datas=[('blocked_walls', 'blocked_walls')],
+    datas=[('C:/New folder/blocked_walls', 'blocked_walls')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
@@ -35,4 +35,5 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
+    icon=['C:/New folder/app_icon.ico'],
 )
